@@ -1,0 +1,280 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.section-header.text-start::before,
+.section-header.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+.carousel-item img{
+    height:700px;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    top:50%;
+    transform:translateY(-50%);
+    bottom:auto;
+    text-align:left;
+}
+
+.carousel-caption h1{
+    max-width:600px;
+}
+
+@media(max-width:768px){
+
+    .carousel-item img{
+        height:350px;
+    }
+
+    .carousel-caption h1{
+        font-size:2rem;
+    }
+
+}
+
+
+.mejores-frutas{
+    padding:80px 10%;
+}
+
+.mejores-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.mejores-img img{
+    width:100%;
+    border-radius:10px;
+}
+
+.mejores-info{
+    flex:1;
+}
+
+.mejores-info h1{
+    margin-bottom:20px;
+}
+
+.btn-green{
+    display:inline-block;
+    background:#3CB815;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+}
+
+.btn-green:hover{
+    color:white;
+}
+
+/* =========================
+   NOS CARACTERIZA
+========================= */
+
+.caracteriza{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.caracteriza-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:50px;
+}
+
+.card-caracteriza{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+.card-caracteriza img{
+    margin-bottom:20px;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.productos{
+    padding:80px 10%;
+}
+
+.productos-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.productos-tabs a{
+    text-decoration:none;
+    margin-left:20px;
+    color:#333;
+    font-weight:600;
+}
+
+.productos-tabs .active{
+    color:#3CB815;
+}
+
+.productos-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.producto-card{
+    border:1px solid #eee;
+    border-radius:10px;
+    overflow:hidden;
+    background:white;
+}
+
+.producto-card img{
+    width:100%;
+}
+
+.producto-info{
+    padding:15px;
+    text-align:center;
+}
+
+.precio{
+    color:#3CB815;
+    font-weight:bold;
+}
+
+.producto-footer{
+    display:flex;
+    justify-content:space-around;
+    padding:15px;
+    border-top:1px solid #eee;
+    background:#f8f8f8;
+}
+
+/* =========================
+   FINCAS
+========================= */
+
+.fincas{
+    background:#3CB815;
+    padding:80px 10%;
+    color:white;
+}
+
+.fincas-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.btn-orange{
+    background:#F65005;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+    background:#111111;
+    color:white;
+    padding:70px 10%;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+.footer-col a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.footer-col a:hover{
+    color:#3CB815;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .mejores-container{
+        flex-direction:column;
+    }
+
+    .caracteriza-cards{
+        grid-template-columns:1fr;
+    }
+
+    .productos-grid{
+        grid-template-columns:1fr;
+    }
+
+    .productos-header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .fincas-container{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+}
